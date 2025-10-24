@@ -1,0 +1,3 @@
+Raspberrypi picoWでMultiCoreを使うサンプル。
+coew0とcore1で異なったタイミングでLEDを点滅させる。
+同期していない
